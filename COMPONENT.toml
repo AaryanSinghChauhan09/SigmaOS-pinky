@@ -1,0 +1,17 @@
+[component]
+name = "SigmaOS-pinky"
+tier = 2
+stability = "beta"
+language = "rust"
+license = "GPL-3.0-or-later"
+description = "pinky(1)-compatible lightweight finger user information reporter"
+upstream = []
+
+[contract]
+provides = ["pinky", "sigmaos-pinky"]
+depends_on = []
+
+[maturity]
+status = "Implemented"
+test_evidence = "cargo test; byte-identical stdout/stderr/exit status vs GNU coreutils pinky 9.4 across the full option surface (sfwiqbhlp, --help/--version, operand filtering) and C/C.UTF-8/en_US.UTF-8/POSIX locales"
+next_milestone = "Maintained"
