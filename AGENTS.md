@@ -23,3 +23,7 @@ cargo fmt --check
 ## Component notes
 
 - pinky(1)-compatible lightweight finger user information reporter
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-pinky-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
