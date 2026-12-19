@@ -1,6 +1,6 @@
 ---
 name: sigmaos-pinky-maintenance
-description: Maintain SigmaOS-pinky (system): pinky(1)-compatible lightweight finger user information reporter
+description: "Maintain SigmaOS-pinky (system): pinky(1)-compatible lightweight finger user information reporter"
 ---
 
 # SigmaOS-pinky Maintenance & Parity Skill
