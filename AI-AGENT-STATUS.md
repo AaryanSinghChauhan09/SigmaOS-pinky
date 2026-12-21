@@ -11,17 +11,24 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** Rust — 3 source file(s), ~924 LOC + 1 shell script(s), ~4 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 1
-- **Last commit:** docs(skill): fill maintenance status fields from STATUS.md (2026-12-21)
-- **Working tree:** clean
+- **Last commit:** docs: refresh STATUS.md what's-next + skill maturity + generated snapshots (2026-12-21)
+- **Working tree:** 1 uncommitted change(s)
 
 ## Connection status
 
-- **Origin:** (no origin)
+- **Origin:** https://github.com/AaryanSinghChauhan09/SigmaOS-pinky.git
 - **Unpushed commits:** 0
 - **Registry:** declared in COMPONENTS.toml
 - **Interconnect:** `tools-sigmaos.sh` present
 - **Provides:** pinky, sigmaos-pinky
 - **Depends on:** —
+
+## What's next
+
+- **Declared maturity:** `Implemented`
+- **Test evidence:** cargo test; byte-identical stdout/stderr/exit status vs GNU coreutils pinky 9.4 across the full option surface (sfwiqbhlp, --help/--version, operand filtering) and C/C.UTF-8/en_US.UTF-8/POSIX locales
+- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
+- Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
 
 ## AI agent rules for future development
 
