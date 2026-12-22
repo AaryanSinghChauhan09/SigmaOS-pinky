@@ -6,7 +6,7 @@ pinky(1)-compatible lightweight finger user information reporter
 
 SigmaOS-pinky is a SigmaOS component. **Language:** rust · **Tier:** 2 · **Stability:** beta
 
-**Provides:** `pinky` `sigmaos-pinky`
+**Provides:** `pinky`, `sigmaos-pinky`
 
 **Depends on:** (none)
 
