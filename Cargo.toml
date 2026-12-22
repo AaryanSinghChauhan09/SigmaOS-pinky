@@ -4,7 +4,7 @@ version = "0.1.0"
 edition = "2021"
 rust-version = "1.75"
 authors = ["SigmaOS Contributors"]
-description = "SigmaOS pinky — lightweight finger user information"
+description = "pinky(1)-compatible lightweight finger user information reporter"
 license = "GPL-3.0-or-later"
 publish = false
 
