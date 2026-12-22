@@ -3,7 +3,7 @@
 ## Component
 
 - **Name:** SigmaOS-pinky
-- **Description:** pinky(1)-compatible logged-in users reporter
+- **Description:** pinky(1)-compatible lightweight finger user information reporter
 - **Manifest:** `COMPONENT.toml`
 - **Agent rules:** `AGENTS.md`
 
