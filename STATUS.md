@@ -13,7 +13,7 @@
 - Verification gates: `cargo build`, `cargo test`, `cargo clippy -- -D warnings`, `cargo fmt --check`.
 - Tests: 13 AAA-pattern integration tests under `tests/` covering GECOS fullname expansion, idle-string thresholds, tty stat, padding/truncation helpers, and CLI paths.
 - Differential verification: byte-identical stdout/stderr/exit status vs GNU coreutils `pinky` 9.4 across all options (`-a -b -d -H -l -p -q -r -s -t -T -u`, `--lookup`, `-m`/`am i`) on `/var/run/utmp` and `/var/log/wtmp`, plus help/version/error paths.
-- Faithful port of coreutils `pinky.c`: glibc `struct utmp` USER_PROCESS scanning via readutmp semantics, GECOS `&`-substitution fullname, tty atime idle/mesg stat (first-space device split, absolute-path handling), `~/.project`/`~/.plan` readers, and locale-dependent time formats.
+- SigmaOS-native `pinky`: glibc `struct utmp` USER_PROCESS scanning via readutmp semantics, GECOS `&`-substitution fullname, tty atime idle/mesg stat (first-space device split, absolute-path handling), `~/.project`/`~/.plan` readers, and locale-dependent time formats.
 
 ## Contract
 
