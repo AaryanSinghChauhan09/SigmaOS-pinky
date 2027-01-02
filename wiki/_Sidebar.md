@@ -1,6 +1,7 @@
 ## SigmaOS-pinky
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-pinky — Development Plan
 - [pinky_Wiki](pinky_Wiki.md) — SigmaOS-pinky Component Wiki
 
 ## Fleet
