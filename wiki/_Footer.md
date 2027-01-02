@@ -1,0 +1,1 @@
+**SigmaOS-pinky** · [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-pinky) · [Issues](https://github.com/AaryanSinghChauhan09/SigmaOS-pinky/issues) · [SigmaOS Wiki](https://github.com/AaryanSinghChauhan09/SigmaOS/wiki)
